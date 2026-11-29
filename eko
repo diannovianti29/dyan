@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+<title>Ekonomi</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #e9edf2;
+}
+
+.ekonomi {
+    background: linear-gradient(135deg, #17263f, #8995a5, #f1f3f6);
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.container {
+    max-width: 850px;
+    margin: auto;
+    padding: 40px 25px;
+    background: white;
+    border-radius: 20px;
+}
+
+h1 {
+    color: #17263f;
+    font-size: 34px;
+    letter-spacing: 4px;
+}
+
+.garis {
+    width: 75px;
+    height: 4px;
+    background: #718096;
+    margin: 15px auto 30px;
+    border-radius: 10px;
+}
+
+p {
+    color: #4b5563;
+    font-size: 15px;
+    line-height: 1.9;
+    text-align: center;
+}
+
+.materi {
+    background: #e9edf2;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 15px;
+}
+
+h2 {
+    color: #17263f;
+    font-size: 21px;
+}
+
+.penutup {
+    border-top: 1px solid #cbd2dc;
+    padding-top: 20px;
+    margin-top: 30px;
+    font-style: italic;
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="ekonomi">
+<div class="container">
+
+<h1>EKONOMI</h1>
+<div class="garis"></div>
+
+<p>
+Ekonomi merupakan ilmu yang mempelajari bagaimana individu
+dan masyarakat mengelola sumber daya yang terbatas untuk
+memenuhi berbagai kebutuhan. Melalui pembelajaran ekonomi,
+saya memahami kegiatan ekonomi serta cara mengambil
+keputusan secara rasional.
+</p>
+
+<div class="materi">
+<h2>Persamaan Dasar Akuntansi</h2>
+<p>
+Persamaan Dasar Akuntansi merupakan konsep dasar dalam
+pencatatan keuangan yang menjelaskan hubungan antara
+aset, liabilitas, dan ekuitas. Materi ini membantu saya
+memahami bagaimana setiap transaksi memengaruhi kondisi
+keuangan suatu perusahaan serta melatih ketelitian dalam
+mencatat transaksi keuangan.
+</p>
+<section class="project-grid" aria-label="Daftar proyek">
+      <article class="project-card">
+      <h3>Hasil Proyek Saya</h3>
+          <p></p>
+          <div>
+          <a class="project-link" href="https://drive.google.com/file/d/12pdQ0svI7iF07E5d5wL6m63li_sSuszg/view?usp=drivesdk">Lihat hasil proyek </a>
+        </div>
+</div>
+
+<div class="materi">
+<h2>Permintaan dan Penawaran</h2>
+<p>
+Permintaan dan penawaran merupakan konsep penting dalam
+kegiatan ekonomi yang menjelaskan hubungan antara jumlah
+barang yang ingin dibeli konsumen dan jumlah barang yang
+ingin dijual produsen pada tingkat harga tertentu.
+Melalui materi ini, saya mempelajari hukum permintaan,
+hukum penawaran, faktor yang memengaruhi keduanya,
+serta terbentuknya harga keseimbangan pasar.
+</p>
+<section class="project-grid" aria-label="Daftar proyek">
+      <article class="project-card">
+      <h3>Hasil Proyek Saya</h3>
+          <p></p>
+          <div>
+          <a class="project-link" href="https://drive.google.com/file/d/1qp0V7OyTuyYXWAUpB5SPsJRjld0qjoGr/view?usp=drivesdk">Lihat hasil proyek </a>
+        </div>
+</div>
+
+<div class="materi">
+<h2>Inflasi dan Indeks Harga</h2>
+<p>
+Inflasi merupakan kenaikan harga barang dan jasa secara
+umum dan terus-menerus dalam suatu periode tertentu.
+Indeks harga digunakan untuk mengukur perubahan harga
+dari waktu ke waktu. Materi ini membantu saya memahami
+perubahan daya beli masyarakat, penyebab inflasi,
+serta dampaknya terhadap kegiatan perekonomian.
+</p>
+<section class="project-grid" aria-label="Daftar proyek">
+      <article class="project-card">
+      <h3>Hasil Proyek Saya</h3>
+          <p></p>
+          <div>
+          <a class="project-link" href="https://drive.google.com/file/d/1f24e-B4FlJecX6z3y8pK_o1Mqa5FLV3o/view?usp=drivesdk">Lihat hasil proyek </a>
+        </div>
+</div>
+
+<p class="penutup">
+Melalui pembelajaran Ekonomi, saya mengembangkan kemampuan
+berpikir kritis, menganalisis permasalahan, memahami
+pengelolaan keuangan, serta mengambil keputusan secara
+tepat dalam kehidupan sehari-hari.
+</p>
+
+</div>
+</section>
+
+</body>
+</html>
